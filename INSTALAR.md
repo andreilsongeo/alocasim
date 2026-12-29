@@ -1,8 +1,10 @@
 # Como usar o AlocaSim
 
-Não há instalação nem planilha: o AlocaSim é um arquivo HTML único que roda
-no navegador, sem servidor e sem guardar dados de ninguém fora do seu
-computador.
+O AlocaSim tem **duas versões completas**. Esta página é a **avulsa**: um
+arquivo HTML único que roda no navegador, sem planilha nem servidor.
+Escolas que já têm a **Base Comum Escolar** usam a versão ligada a ela —
+estudantes, salas e timbre lidos da base, dados guardados na planilha do
+módulo — instalada pelo [roteiro da pasta `planilha/`](planilha/INSTALAR.md).
 
 ## Dois jeitos de usar
 

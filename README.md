@@ -8,12 +8,18 @@ imprimir.
 Faz parte do [Escola em Módulos](https://escolaemmodulos.com.br/): módulos
 gratuitos, feitos por professores para escolas públicas.
 
-## Como funciona
+## Duas versões completas
 
-- **Sem planilha e sem servidor.** É um arquivo HTML único; os dados ficam
-  no navegador de quem usa. O botão **Backup** exporta um arquivo JSON para
+- **Avulsa, sem planilha:** arquivo HTML único; os dados ficam no
+  navegador de quem usa. O botão **Backup** exporta um arquivo JSON para
   guardar o trabalho ou levar para outro computador, e o **Restaurar
-  Backup** traz de volta.
+  Backup** traz de volta. Ideal para conhecer e para uso pontual.
+- **Ligada à Base Comum Escolar** (pasta [`planilha/`](planilha/)):
+  estudantes, salas e timbre são lidos da Base Comum da escola, sem
+  redigitar, e eventos e alocações ficam guardados numa planilha do
+  módulo na conta da escola. A leitura é somente leitura e atipia, laudo
+  e CID nunca entram no AlocaSim — só o atendimento operacional de apoio.
+  Instale pelo [roteiro da versão planilha](planilha/INSTALAR.md).
 - **Degustação:** na primeira abertura, um evento de exemplo com estudantes
   e salas fictícios já vem alocado, para conhecer o resultado sem cadastrar
   nada. Apague o exemplo quando for usar de verdade.
